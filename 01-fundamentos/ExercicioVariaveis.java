@@ -29,7 +29,7 @@ public class ExercicioVariaveis {
         System.out.println("Idade: " + idade);
         System.out.println("Altura: " + altura);
         System.out.println("Trabalha com Programação: " + trabalhaProgramacao);
-        System.out.println("Incial sobrenome: " + inicialSobrenome);
+        System.out.println("Inicial sobrenome: " + inicialSobrenome);
 
 
         // ---------------------------------------------------------------
@@ -69,8 +69,8 @@ public class ExercicioVariaveis {
         // TODO: imprima letra + 1 e depois (char) (letra + 1).
         // Pergunta: por que os resultados são diferentes?
 
-        System.out.println(letra + 1);
-        System.out.println((char)(letra+1));
+        System.out.println(letra + 1); // char é um número disfarçado de letra, então soma 1 e mostra o valor correspondente a Letra
+        System.out.println((char)(letra+1)); // aqui faz o contrário
 
         // ---------------------------------------------------------------
         // 6) Erros de compilação (descomente UMA linha por vez, rode e leia o erro)

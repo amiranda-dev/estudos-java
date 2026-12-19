@@ -74,9 +74,9 @@ public class ExercicioVariaveis {
 
         // ---------------------------------------------------------------
         // 6) Erros de compilação (descomente UMA linha por vez, rode e leia o erro)
-        // int x = 3.5; -> possivel perda de valor
-        // float f = 2.5; -> pense que é um numero double
-        // long l = 8100000000; -> valor muito grande, ausencia do L
+        // double x = 3.5; -> possivel perda de valor
+        // float f = 2.5F; -> pense que é um numero double
+        // long l = 8100000000L; -> valor muito grande, ausencia do L
         // final int MAX = 10; MAX = 20; -> variavel constante nao pode alterar
         // TODO: para cada linha, escreva aqui em comentário o motivo do erro
         //       e como corrigir.
